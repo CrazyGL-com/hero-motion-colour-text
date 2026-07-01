@@ -1,0 +1,14 @@
+crazygl-hero[data-crazygl="motion-colour-text"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="motion-colour-text"] .crazygl-mct-wrap { text-align: center; }
+crazygl-hero[data-crazygl="motion-colour-text"] .crazygl-mct-h {
+	line-height: 1; letter-spacing: -0.03em;
+	background-size: 200% 200%;
+	background-position: 0% 0%;
+	-webkit-background-clip: text; background-clip: text; color: transparent;
+	animation: cgl-mct-spin var(--cgl-mct-spin, 8s) linear infinite, cgl-mct-pan var(--cgl-mct-pan, 14s) ease-in-out infinite;
+	filter: hue-rotate(0deg);
+	will-change: filter, background-position;
+}
+@keyframes cgl-mct-spin { from { filter: hue-rotate(0deg); } to { filter: hue-rotate(360deg); } }
+@keyframes cgl-mct-pan { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+crazygl-hero[data-crazygl="motion-colour-text"] .crazygl-mct-sub { margin-top: 12px; font-size: clamp(14px, 1.4vw, 18px); }
